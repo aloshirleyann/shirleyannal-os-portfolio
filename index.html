@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shirley | Portfolio</title>
+    <meta
+      name="description"
+      content="Shirley's portfolio landing page for selected projects, creative work, and contact details."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="mini-bar">
+        <span>Shirley - Portfolio</span>
+        <a href="#projects">selected work</a>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="sr-only">Open navigation</span>
+        </button>
+
+        <a class="brand" href="#top" aria-label="Shirley home">Shirley</a>
+
+        <div class="nav-links" id="nav-links">
+          <a class="active" href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="social-links" aria-label="Social links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="5"></rect>
+              <circle cx="12" cy="12" r="3.5"></circle>
+              <circle cx="17.5" cy="6.5" r="1"></circle>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.5 10v8"></path>
+              <path d="M6.5 6.5v.01"></path>
+              <path d="M11 18v-8"></path>
+              <path d="M11 13.5c0-2 1.3-3.5 3.3-3.5 2.1 0 3.2 1.4 3.2 3.8V18"></path>
+            </svg>
+          </a>
+          <a href="mailto:hello@shirleyportfolio.com" aria-label="Email Shirley">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3.5" y="5.5" width="17" height="13" rx="2"></rect>
+              <path d="m4.5 7 7.5 6 7.5-6"></path>
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <p class="eyebrow">Portfolio landing page</p>
+          <h1 id="hero-title">Hi, I'm Shirley. I create thoughtful digital work.</h1>
+          <p class="hero-copy">
+            A portfolio landing page is a place to showcase previous projects and replace a
+            traditional resume with work people can explore.
+          </p>
+          <a class="primary-link" href="#about">Read more about me</a>
+        </div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected projects</p>
+          <h2 id="projects-title">Work highlights</h2>
+        </div>
+
+        <div class="filter-bar" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="design">Design</button>
+          <button class="filter-button" type="button" data-filter="web">Web</button>
+          <button class="filter-button" type="button" data-filter="writing">Writing</button>
+          <button class="filter-button" type="button" data-filter="certificates">Certificates</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="web">
+            <img
+              src="assets/project-traveloop.png"
+              alt="Traveloop travel and tour booking website homepage"
+              width="1600"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Web</span>
+              <h3>TRAVELOOP Website</h3>
+              <p>A smart travel and tour booking website for destinations, resorts, tours, and plans.</p>
+              <a
+                class="project-visit"
+                href="https://traveloop.my.canva.site/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Visit website
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <img
+              src="assets/project-onetagumvision.png"
+              alt="ONETAGUMVISION project monitoring and visualization design"
+              width="900"
+              height="1200"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Design</span>
+              <h3>ONETAGUMVISION Poster</h3>
+              <p>A research poster for the ONETAGUMVISION project monitoring and visualization system.</p>
+              <a
+                class="project-visit"
+                href="https://www.figma.com/proto/UKMXGGBx2PGvpne3K3fnjW/ONETAGUMVISION-USER-MANUAL?node-id=15-2&t=ua8aWDvNYEUZewia-1"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View poster
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <img
+              src="assets/project-brand.jpg"
+              alt="Brand identity materials arranged with blank cards and color samples"
+              width="900"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Design</span>
+              <h3>Brand Identity System</h3>
+              <p>Visual direction, reusable assets, and launch guidelines for a growing studio.</p>
+              <button type="button" class="project-details" data-project="brand">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <img
+              src="assets/project-desk.jpg"
+              alt="Creative desk with laptop, wireframes, color samples, and notes"
+              width="900"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Web</span>
+              <h3>Portfolio CMS Redesign</h3>
+              <p>A faster content workflow with polished layouts for case studies and media.</p>
+              <button type="button" class="project-details" data-project="cms">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <img
+              src="assets/project-mural.jpg"
+              alt="Bright studio interior with a colorful abstract mural and plants"
+              width="900"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Design</span>
+              <h3>Interior Campaign Art</h3>
+              <p>Large-format visuals made for a calm hospitality space and social campaign.</p>
+              <button type="button" class="project-details" data-project="interior">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <img
+              src="assets/project-booking.jpg"
+              alt="Tablet and phone showing an abstract booking interface on a desk"
+              width="900"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Web</span>
+              <h3>Studio Booking Flow</h3>
+              <p>An appointment journey with clear steps, responsive forms, and friendly states.</p>
+              <button type="button" class="project-details" data-project="booking">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="writing">
+            <img
+              src="assets/project-editorial.jpg"
+              alt="Notebook and writing tools representing editorial writing work"
+              width="900"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Writing</span>
+              <h3>Editorial Story Kit</h3>
+              <p>Messaging, article outlines, and reusable copy blocks for a creative launch.</p>
+              <button type="button" class="project-details" data-project="editorial">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <img
+              src="assets/project-event.jpg"
+              alt="Laptop and planning materials for an event landing page"
+              width="900"
+              height="1350"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Web</span>
+              <h3>Event Landing Page</h3>
+              <p>A concise event site with ticket calls to action, agenda blocks, and partner space.</p>
+              <button type="button" class="project-details" data-project="event">View project</button>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-gis-platform.png"
+              alt="Certificate of participation for the GIS-driven project monitoring platform"
+              width="1600"
+              height="1131"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>Capstone Project Exhibit 2026</h3>
+              <p>Certificate of participation for presenting the GIS-driven project monitoring platform.</p>
+              <button type="button" class="project-details" data-project="certificateGis">View certificate</button>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-01.jfif"
+              alt="On-the-job training certificate of completion"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>OJT Completion</h3>
+              <p>Certificate of completion for on-the-job training with the City Government of Tagum.</p>
+              <a class="project-visit" href="assets/certificate-01.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-02.jfif"
+              alt="Certificate of appreciation for tree growing activity"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>Tree Growing Activity</h3>
+              <p>Certificate of appreciation for active participation in a community tree growing activity.</p>
+              <a class="project-visit" href="assets/certificate-02.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-03.jfif"
+              alt="Certificate of appreciation from Davao del Norte State College Institute of Computing"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>Research Presentation</h3>
+              <p>Certificate of appreciation for presenting and contributing to an academic research activity.</p>
+              <a class="project-visit" href="assets/certificate-03.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-04.jfif"
+              alt="Certificate of completion for advanced seminar series day one"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>Advanced Seminar Series</h3>
+              <p>Certificate of completion for the advanced seminar series for BSIT fourth-year students.</p>
+              <a class="project-visit" href="assets/certificate-04.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-05.jfif"
+              alt="Certificate of completion for advanced seminar series day two"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>Graphic Design Seminar</h3>
+              <p>Certificate of completion for a seminar on color, psychology, and practical design use.</p>
+              <a class="project-visit" href="assets/certificate-05.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-06.jfif"
+              alt="Cisco Networking Academy certificate for Introduction to Packet Tracer"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>Introduction to Packet Tracer</h3>
+              <p>Cisco Networking Academy certificate for completing the Introduction to Packet Tracer course.</p>
+              <a class="project-visit" href="assets/certificate-06.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card reveal" data-category="certificates">
+            <img
+              src="assets/certificate-07.jfif"
+              alt="Certificate of completion for the ONETAGUMVISION capstone project"
+              width="1200"
+              height="850"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="project-info">
+              <span>Certificates</span>
+              <h3>ONETAGUMVISION Completion</h3>
+              <p>Certificate recognizing the ONETAGUMVISION capstone project for the City Government of Tagum.</p>
+              <a class="project-visit" href="assets/certificate-07.jfif" target="_blank" rel="noreferrer">
+                View certificate
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section about-landing" id="about" aria-labelledby="about-title">
+        <div class="about-content">
+          <p class="eyebrow">About Shirley</p>
+          <h2 id="about-title">"Explore my work, learn my story, and grow with me."</h2>
+          <p>
+            Welcome to Shirley's portfolio, a bright space for creative projects, frontend polish,
+            and clear stories that turn ideas into memorable digital experiences.
+          </p>
+          <div class="about-actions">
+            <a class="about-button primary" href="#projects">View Projects</a>
+            <a class="about-button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="about-portrait" aria-label="Portrait of Shirley">
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <img
+            src="assets/shirley-cutout.png"
+            alt="Shirley smiling outdoors"
+            width="1050"
+            height="1400"
+            loading="eager"
+            decoding="async"
+          />
+          <div class="stat-card stat-card-left">
+            <strong>1000+</strong>
+            <span>Ideas shaped</span>
+          </div>
+          <div class="stat-card stat-card-right">
+            <strong>100+</strong>
+            <span>Details polished</span>
+          </div>
+        </div>
+
+        <div class="about-brand-strip" aria-label="Skills and tools">
+          <span>Creative Direction</span>
+          <span>Frontend</span>
+          <span>Portfolio</span>
+          <span>Content Clarity</span>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <p>Send a short note and the page will confirm it for you right away.</p>
+          <button class="copy-email" type="button" data-email="hello@shirleyportfolio.com">
+            Copy email
+          </button>
+        </div>
+
+        <form class="contact-form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" autocomplete="name" required />
+            <small></small>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required />
+            <small></small>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+            <small></small>
+          </label>
+          <button type="submit">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Shirley Portfolio</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5"></path>
+        <path d="m5 12 7-7 7 7"></path>
+      </svg>
+    </button>
+
+    <dialog class="project-modal" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 6 12 12"></path>
+          <path d="m18 6-12 12"></path>
+        </svg>
+      </button>
+      <p class="eyebrow" id="modal-category"></p>
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+      <ul id="modal-list"></ul>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
